@@ -3,7 +3,7 @@ name = "audio-recorder"
 version = "0.1.0"
 description = "A simple audio recorder that saves to WAV files with timestamps."
 authors = ["Roman <odin_iz_nas_true@mail.ru>"]
-license = "MIT OR Apache-2.0" # Выбери подходящую лицензию
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Romchik-zver/audio-recorder"
 edition = "2024"
 
